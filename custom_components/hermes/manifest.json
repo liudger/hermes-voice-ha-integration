@@ -1,11 +1,11 @@
 {
   "domain": "hermes",
-  "name": "Hermes Voice Assistant",
-  "codeowners": ["@rusty4444"],
+  "name": "Hermes Assist Bridge",
+  "codeowners": ["@liudger"],
   "config_flow": true,
-  "documentation": "https://github.com/rusty4444/hermes-voice-ha-integration",
+  "documentation": "https://github.com/liudger/hermes-voice-ha-integration",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/rusty4444/hermes-voice-ha-integration/issues",
+  "issue_tracker": "https://github.com/liudger/hermes-voice-ha-integration/issues",
   "requirements": [],
-  "version": "0.0.12"
+  "version": "0.1.0"
 }

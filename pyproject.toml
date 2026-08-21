@@ -1,45 +1,17 @@
 [project]
-name = "hermes-voice-ha-integration"
-version = "0.0.12"
-description = "Home Assistant voice stack integration for Hermes Agent"
-authors = [{name = "Sam Russell", email = "rusty4444@users.noreply.github.com"}]
+name = "hermes-ha-assist-bridge"
+version = "0.1.0"
+description = "Minimal Home Assistant Assist bridge for Hermes Agent"
+authors = [{name = "Willem-Jan van Rootselaar"}]
 license = "MIT"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = [
-    "aiohttp>=3.9",
-    "pydantic>=2.0",
-]
-
-[project.scripts]
-hermes-ha-install-plugins = "plugins.install_hermes_ha_plugins:main"
+dependencies = ["aiohttp>=3.9"]
 
 [project.optional-dependencies]
-dev = [
-    "pytest>=8",
-    "pytest-asyncio>=0.24",
-    "pytest-cov>=5",
-    "PyYAML>=6.0",
-    "build>=1.2",
-]
-
-voice = [
-    "edge-tts>=6.1",
-    "sounddevice>=0.4",
-    "numpy>=1.26",
-]
-
-voice-stt = [
-    "faster-whisper>=1.0",
-]
-
-voice-wake = [
-    "pvporcupine>=3.0",
-    "pyaudio>=0.2",
-]
+dev = ["pytest>=8"]
 
 [tool.pytest.ini_options]
-asyncio_mode = "auto"
 testpaths = ["tests"]
 pythonpath = ["."]
 
@@ -49,8 +21,7 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 include = ["plugins*"]
-exclude = ["addon*", "custom_components*", "skills*", "tests*"]
+exclude = ["custom_components*", "tests*"]
 
 [tool.setuptools.package-data]
-"plugins.home_assistant" = ["plugin.yaml", "README.md"]
-"plugins.voice_stack" = ["plugin.yaml", "README.md"]
+"plugins.ha_assist_bridge" = ["plugin.yaml"]
